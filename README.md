@@ -18,3 +18,8 @@
 * Richard Bass webpage: http://bass.math.uconn.edu/ contains nice material on Probability Theory and Stochastic Processes
 
 ***
+
+**TSP**
+* Datasets: http://elib.zib.de/pub/mp-testdata/tsp/tsplib/tsplib.html
+*
+***
