@@ -1,6 +1,12 @@
 site_name: Random Bits
 theme:
   name: material
+  features:
+    - navigation.instant
+    - navigation.tracking
+    # Tabs for navigating on header of page sticky -> always visible
+    - navigation.tabs
+    - navigation.tabs.sticky
 
 markdown_extensions:
   # Code display
@@ -21,6 +27,7 @@ markdown_extensions:
   - def_list
   - pymdownx.tasklist:
       custom_checkbox: true
+
 
 extra_javascript:
   - javascripts/mathjax.js
