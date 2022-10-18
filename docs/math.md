@@ -2,11 +2,21 @@
 title: Math
 ---
 # Math texts
+Notes containing the essential results in complex analysis:
+[Complex Analysis notes :fontawesome-solid-file-pdf:](documents/ComplexAnalysis.pdf){ .md-button }
+
+Notes written for a lecture I gave on topological dynamics for a PhD course.
+This is a trimmed down version of the material of lecture notes posted Terrence
+Tao on his [blog](https://terrytao.wordpress.com/category/teaching/254a-ergodic-theory/):
+[Topological Dynamics notes :fontawesome-solid-file-pdf:](documents/Topological_Dynamics_Van_der_Waerden.pdf){ .md-button }
+
+My bachelor's thesis on the topic of weak solutions of semilinear elliptic
+equations and their regularity properties.
+[Regularity of semilinear elliptic partial differential equations with critical Sobolev exponents :fontawesome-solid-file-pdf: ](https://www.diva-portal.org/smash/get/diva2:1334760/FULLTEXT01.pdf)
 
 # Useful links and Websites
 Arnaud Doucet (Oxford Professor has a nice page with SMC and Particle filter links:
  [Sequential Monte Carlo Methods & Particle Filters Resources](https://www.stats.ox.ac.uk/~doucet/smc_resources.html)
-
 
 
 ## Measuring execution times in C
