@@ -11,8 +11,11 @@ I'm and Engineering Physics Student at KTH, currently
 enrolled in the M.sc. programme in Computer Science, specialized on
 High Performance Computing. Before that I worked for 2 years as a Research
 Engineer working on indoor positioning systems for mobile devices. Before
-that I spent most of my time taking math courses instead of (if you ask me less
-interesting) engineering courses.
+that I spent most of my time studying mathematics though my formal undergraduate education
+is in engineering physics. I'm currently studying for a M.Sc. in Computer Science specializing
+towards High Performance Computing, and have all but a thesis left for my masters degree in
+pure mathematics, which I will write spring 2023.
+
 
 My main technical interests are:
 
