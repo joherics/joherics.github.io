@@ -37,6 +37,24 @@ I'm merging into one large reference text at the moment.
 [Gerald Teschl's webpage](https://www.mat.univie.ac.at/~gerald/ftp/index.html#ln)
 
 
+## AI
+
+### ML
+
+[Probabilistic Machine Learning book 1](https://probml.github.io/pml-book/book1.html)
+
+[Probabilistic Machine Learning book 2](https://probml.github.io/pml-book/book2.html)
+
+### Probabilistic Graphical Models
+
+[Lectures on Graphical Models](http://web.math.ku.dk/~lauritzen/papers/gmnotes.pdf)
+by Steffen L. Lauritzen.
+
+[Graphical Models, Exponential Families, and Variational Inference](https://people.eecs.berkeley.edu/~wainwrig/Papers/WaiJor08_FTML.pdf)
+by Martin J. Wainwright and Michael I. Jordan.
+
+[Lecture Notes](https://perso.ens-lyon.fr/antoine.barrier/en/documents/lecture_notes/MVA_PGM_course.pdf) by Antoine Barrier.
+
 
 
 ## RNG links
