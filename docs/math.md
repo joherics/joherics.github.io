@@ -2,48 +2,101 @@
 title: Math
 ---
 # Math texts
-Notes containing the essential results in complex analysis:
-[Complex Analysis notes :fontawesome-solid-file-pdf:](documents/ComplexAnalysis.pdf){ .md-button }
 
-Notes written for a lecture I gave on topological dynamics for a PhD course.
-This is a trimmed down version of the material of lecture notes posted Terrence
-Tao on his [blog](https://terrytao.wordpress.com/category/teaching/254a-ergodic-theory/):
-[Topological Dynamics notes :fontawesome-solid-file-pdf:](documents/Topological_Dynamics_Van_der_Waerden.pdf){ .md-button }
 
+## My texts
+
+[Regularity of semilinear elliptic partial differential equations with critical Sobolev exponents :fontawesome-solid-file-pdf: ](https://www.diva-portal.org/smash/get/diva2:1334760/FULLTEXT01.pdf)
 My bachelor's thesis on the topic of weak solutions of semilinear elliptic
 equations and their regularity properties.
-[Regularity of semilinear elliptic partial differential equations with critical Sobolev exponents :fontawesome-solid-file-pdf: ](https://www.diva-portal.org/smash/get/diva2:1334760/FULLTEXT01.pdf)
 
-# Useful links and Websites
-Arnaud Doucet (Oxford Professor has a nice page with SMC and Particle filter links:
- [Sequential Monte Carlo Methods & Particle Filters Resources](https://www.stats.ox.ac.uk/~doucet/smc_resources.html)
+[Weak Solutions of PDEs :fontawesome-solid-file-pdf:](documents/weak_solutions_of_pdes.pdf)
+A motivation/introduction to weak solutions of partial differential equations, only neccessary
+background is basic real analysis and knowledge of Hilbert spaces.
 
 
-## Measuring execution times in C
-Measuring execution times in C
-``` c
-#include<sys/time.h>
 
-// Timer functions note, returns time in sec
-double mysecond() {
-  struct timeval tp;
-  struct timezone tzp;
-  int i;
-  i = gettimeofday(&tp, &tzp);
-  return ((double)tp.tv_sec + (double)tp.tv_usec * 1.e-6);
-}
+[Topological Dynamics notes :fontawesome-solid-file-pdf:](documents/Topological_Dynamics_Van_der_Waerden.pdf)
+Notes written for a lecture I gave on topological dynamics and
+[Van der Waerden's Theorem](https://en.wikipedia.org/wiki/Van_der_Waerden%27s_theorem)
+in a PhD course.
+They are a trimmed down version of some lecture notes posted by Terrence
+Tao on his [blog](https://terrytao.wordpress.com/category/teaching/254a-ergodic-theory/)
 
-// Example measurement
-int ITERATIONS = 100;
-double t1 = mysecond();
-for (j=0; j<ITERATIONS; j++)
-  for (i=0; i<N; i++) {
-    FUNCTION_TO_BE_MEASURED() // Make sure this is not optimised away by the compiler
-  }
-double t2 = mysecond();
+[Complex Analysis notes :fontawesome-solid-file-pdf:](documents/ComplexAnalysis.pdf)
+Notes containing the essential results in complex analysis:
 
-printf("Execution time: %11.8f s (average over %d iterations)\n",
-         (t2 - t1) / ((float)ITERATIONS), ITERATIONS);
-```
+I have quite a lot of notes/summaries containing the most important results
+from a variety of graduate and advanced undergraduate courses I have read, which
+I'm merging into one large reference text at the moment.
+
+
+## Analysis links
+[Real Analysis for Graduate Students](https://bass.math.uconn.edu/real.html) by Richard Bass
+
+[Gerald Teschl's webpage](https://www.mat.univie.ac.at/~gerald/ftp/index.html#ln)
+
+
+
+
+## RNG links
+
+[Pierre L'Ecuyer's publications](https://www.iro.umontreal.ca/~lecuyer/papers.html)
+
+[xoshiro/xoroshiro](https://prng.di.unimi.it) - Sebastiano Vignas webpage
+
+[www.pcg-random.org](https://www.pcg-random.org) PCG family blog by Melissa O'neill.
+The [pcg paper](https://www.pcg-random.org/pdf/hmc-cs-2014-0905.pdf).
+
+
+[Pseudo Random Number Generators](https://www.agner.org/random/) - Agner fogs webpage.
+
+[prng google forum](https://groups.google.com/g/prng)
+
+
+### RNG Testing libraries
+
+[TestU01 :simple-github:](https://github.com/umontreal-simul/TestU01-2009)
+
+[PractRand :simple-github:](https://pracrand.sourceforge.net)
+
+
+## SMC and MCMC links
+
+[Particles :simple-github:](https://github.com/nchopin/particles) Python library for SMC
+
+[An Introduction to Sequential Monte Carlo](https://link.springer.com/book/10.1007/978-3-030-47845-2)
+
+
+[Feynman-Kac models and interacting particle systems](https://people.bordeaux.inria.fr/pierre.delmoral/simulinks.html)
+links by Pierre Del Moral
+
+Arnaud Doucet
+[Sequential Monte Carlo Methods & Particle Filters Resources](https://www.stats.ox.ac.uk/~doucet/smc_resources.html)
+
+[Stochastic Simulation](http://people.maths.ox.ac.uk/~gilesm/mc/stoch_sim/) page by Mike Giles
+
+
+[Chopin et al blog](https://statisfaction.wordpress.com)
+
+## Topology links
+
+I feel strongly for the books by Dugundji and Munkres and when it comes to point set topology.
+It's too bad that Dugundji's book is out of print and Munkres book has been converted
+into some new internation edition by the publisher.
+
+[Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html) by Allen Hatcher.
+
+[Computational Topology For Data Analysis](https://www.cs.purdue.edu/homes/tamaldey/book/CTDAbook/CTDAbook.html)
+
+### Persistent Homology libraries
+
+[Ripser :simple-github:](https://github.com/Ripser/ripser)
+
+[Ripser++ :simple-github:](https://github.com/simonzhang00/ripser-plusplus)
+
+[giotto-ph :simple-github:](https://github.com/giotto-ai/giotto-ph)
+
+
 
 

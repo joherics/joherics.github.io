@@ -8,7 +8,7 @@
 !_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
 !_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
 !_TAG_PROGRAM_URL	https://ctags.io/	/official site/
-!_TAG_PROGRAM_VERSION	5.9.0	/5abc6039/
+!_TAG_PROGRAM_VERSION	5.9.0	/83c1a093/
 displayMath	docs/javascripts/mathjax.js	/^    displayMath: [["\\\\[", "\\\\]"]],$/;"	p	property:window.MathJax.tex
 ignoreHtmlClass	docs/javascripts/mathjax.js	/^    ignoreHtmlClass: ".*|",$/;"	p	property:window.MathJax.options
 inlineMath	docs/javascripts/mathjax.js	/^    inlineMath: [["\\\\(", "\\\\)"]],$/;"	p	property:window.MathJax.tex
