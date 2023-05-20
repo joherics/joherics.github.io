@@ -19,6 +19,18 @@ it look really promising.
 [How to Benchmark Code Execution Times on Intel IA-32 and IA-64 Instruction Set Architectures](https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/ia-32-ia-64-benchmark-code-execution-paper.pdf)
 
 
+### Scalasc and ScoreP
+
+```
+scorep [compiler_command]
+```
+e.g.
+
+```
+scorep g++ main.cpp -o a.out
+```
+
+
 ## General Rules On Presenting Data
 [https://htor.inf.ethz.ch/publications/img/hoefler-scientific-benchmarking.pdf](Scientific Benchmarking of Parallel Computing Systems)
 

@@ -16,7 +16,7 @@ is in Engineering Physics, and I've also taken courses in Business and Economics
 Stockholm School of Economics.
 
 I love working on problems where I can combine my knowledge in mathematics and computing
-to write/improve scientific sofware. But I also have an interest in pure matehmatics.
+to write/improve scientific sofware. But I also have an interest in pure mathematics.
 My primary areas of interest:
 
 
