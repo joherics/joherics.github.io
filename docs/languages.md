@@ -4,6 +4,36 @@ title: Languages
 
 ## C++
 
+### STL implementations
+- [libstdc++](https://gcc.gnu.org/onlinedocs/libstdc++/latest-doxygen/index.html) GNU's C++ STL implementation.
+
+- [:material-github: libc++](https://github.com/llvm/llvm-project/tree/main/libcxx) Clang's C++ STL implementation.
+
+### Links
+
+- [:material-web: hackingcpp](https://hackingcpp.com) Articles, Cheat Sheets and tutorials for modern C++ and standard library features.
+
+- [:material-web: cppreference](https://en.cppreference.com/w/) Reference for entire C++ std library
+
+- [:material-web: C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) C++ core guidelines maintained by Bjarne Stroustrup and Herb Sutter.
+
+
+### Books :books:
+I've read a ton of books on C++, these are the few which I
+find to be both excellent and fairly up to date with modern C++.
+
+- [The C++ Programming Language](https://www.stroustrup.com/4th.html)
+A very thorough guide/reference of modern C++, which covers most of the language. I really like this book!
+
+- [C++ Templates - The Complete Guide](http://www.tmplbook.com) Solid reference for template metaprogramming. The next step after this book is usually to look at STL implementations.
+
+- [C++ Concurrency in Action](https://www.manning.com/books/c-plus-plus-concurrency-in-action-second-edition)
+Great book covering C++ standard library concurrency and parallel computing. If you're interested
+in OpenMP, MPI or other resources on parallel or distributed programming I suggest you look at
+my recommended resources on my [computing page](computing.md)
+
+
+
 ### CRTP and mixins
 The **c**uriosly **r**ecurring **t**emplate **p**attern, or CRTP for short.
 
@@ -12,10 +42,67 @@ template <typename Derived>
 class Base {
 };
 
-templaet <typename T>
-class Derived : public Based<Derived<T>> {
+template <typename T>
+class Derived : public Base<Derived<T>> {
 };
 ```
+
+### multidimensional array indexing (prior to mdspan)
+Let $A$ be a $m\times n$ matrix ($m$ rows and $n$ columns).
+
+$$
+A = \begin{pmatrix}
+  a_{0,0} & a_{0,1} & \cdots & a_{0,n-1} \\
+  a_{1,0} & a_{1,1} & \cdots & a_{1,n} \\
+  \vdots  & \vdots  & \ddots & \vdots  \\
+  a_{m-1,0} & a_{m,1} & \cdots & a_{m-1,n-1}  
+\end{pmatrix}
+$$
+
+There are two major storage layouts for dense matrices in memory:
+
+**row-major** (C-style) array indexing of A stores the elements with rows at contiguous
+memory locations:
+```c++
+    a_ij =  A[n*i + j]
+```
+
+$$
+    A = (a_{0,0}, a_{0,1}, \dots, a_{0,n-1}, a_{1,0}, a_{1,1}, \dots, a_{1, n-1}, \dots, a_{m-1, n-1}).
+$$
+
+**column-major** (Fortran-style) array indexing of A stores the elements
+```c++
+    a_ij =  A[m*j + i]
+```
+
+$$
+    A = (a_{0,0}, a_{1,0}, \dots, a_{m-1,0}, a_{0,1}, a_{1,1}, \dots, a_{m-1, 1}, \dots, a_{m-1, n-1}).
+$$
+
+Assume that $A$ is a submatrix of a larger $m_M \times n_M$ matrix $M$. Then the indexing must
+take this into account. The **leading dimension** of $A$ is defined as the column/row size 
+of the super-matrix $M$ if $M$ is row/column-major.
+
+
+
+
+
+
+### mdspan
+
+The multidimensioanl span, i.e. **mdspan** is part of C++ 23 standard library, however there is
+reference implementation which is part of Kokkos and available at github [:simple-github: mdspan](https://github.com/kokkos/mdspan).
+```c++
+    
+```
+
+**References**
+
+- [:octicons-file-16: mdspan proposal](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/p0009r16.html)
+- [:simple-youtube: Multidimensional C++](https://youtu.be/aFCLmQEkPUw) CppNorth 2022 talk by Bryce Adelstein Lelbach, the best mdspan overview/introduction I have found.
+
+
 ## CUDA
 
 ### Documentation and Useful Links
@@ -130,8 +217,11 @@ Article on s
 
 
 ## LaTeX 
-The place to find the documentation of pretty much any latex package worth having
-[CTAN Comprehensive TEXT Archive Network](https://ctan.org)
+
+- [:octicons-file-16: LaTeX/Mathematics Wikibooks](https://en.wikibooks.org/wiki/LaTeX/Mathematics)
+short reference for latex math typestting and symbols.
+
+- [:material-web: CTAN Comprehensive TEXT Archive Network](https://ctan.org)
 
 A webpage I recently found which I wish I'd seen when I was new to TeX [LaTeX USI](https://steeven9.github.io/USI-LaTeX/index.html)
 

@@ -1,10 +1,11 @@
 ---
 title: Math
 ---
-# Math texts
 
+Here I share some of my math notes as well as links to some of my favourite articles,
+books, and math material I've stumbled upon. Hopefully they can be of use!
 
-## My math notes
+## My texts and notes
 
 
 [:fontawesome-solid-file-pdf: Regularity of semilinear elliptic partial differential equations with critical Sobolev exponents ](https://www.diva-portal.org/smash/get/diva2:1334760/FULLTEXT01.pdf)
@@ -42,33 +43,61 @@ from a variety of graduate and advanced undergraduate courses I have read, which
 I'm merging into one large reference text at the moment.
 
 
-## Analysis links
+## Favourite Articles
+
+- [Tensors in Computations](https://arxiv.org/abs/2106.08090)
+
+-
+
+-
+
+-
+
+## Useful Resources and Links
+
+### Topology
+I feel strongly for the books by Dugundji and Munkres and when it comes to point set topology.
+It's too bad that Dugundji's book is out of print and Munkres book has been converted
+into some new internation edition by the publisher.
+
+[Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html) by Allen Hatcher.
+
+[Computational Topology For Data Analysis](https://www.cs.purdue.edu/homes/tamaldey/book/CTDAbook/CTDAbook.html)
+
+### Persistent Homology libraries
+
+[Ripser :simple-github:](https://github.com/Ripser/ripser)
+
+[Ripser++ :simple-github:](https://github.com/simonzhang00/ripser-plusplus)
+
+[giotto-ph :simple-github:](https://github.com/giotto-ai/giotto-ph)
+
+### Analysis Resources
 [Real Analysis for Graduate Students](https://bass.math.uconn.edu/real.html) by Richard Bass
 
 [Gerald Teschl's webpage](https://www.mat.univie.ac.at/~gerald/ftp/index.html#ln)
 
 
-## AI
+### SMC and MCMC links
 
-### ML
+[Particles :simple-github:](https://github.com/nchopin/particles) Python library for SMC
 
-[Probabilistic Machine Learning book 1](https://probml.github.io/pml-book/book1.html)
-
-[Probabilistic Machine Learning book 2](https://probml.github.io/pml-book/book2.html)
-
-### Probabilistic Graphical Models
-
-[Lectures on Graphical Models](http://web.math.ku.dk/~lauritzen/papers/gmnotes.pdf)
-by Steffen L. Lauritzen.
-
-[Graphical Models, Exponential Families, and Variational Inference](https://people.eecs.berkeley.edu/~wainwrig/Papers/WaiJor08_FTML.pdf)
-by Martin J. Wainwright and Michael I. Jordan.
-
-[Lecture Notes](https://perso.ens-lyon.fr/antoine.barrier/en/documents/lecture_notes/MVA_PGM_course.pdf) by Antoine Barrier.
+[An Introduction to Sequential Monte Carlo](https://link.springer.com/book/10.1007/978-3-030-47845-2)
 
 
+[Feynman-Kac models and interacting particle systems](https://people.bordeaux.inria.fr/pierre.delmoral/simulinks.html)
+links by Pierre Del Moral
 
-## RNG links
+Arnaud Doucet
+[Sequential Monte Carlo Methods & Particle Filters Resources](https://www.stats.ox.ac.uk/~doucet/smc_resources.html)
+
+[Stochastic Simulation](http://people.maths.ox.ac.uk/~gilesm/mc/stoch_sim/) page by Mike Giles
+
+
+[Chopin et al blog](https://statisfaction.wordpress.com)
+
+
+### RNG links
 
 [Pierre L'Ecuyer's publications](https://www.iro.umontreal.ca/~lecuyer/papers.html)
 
@@ -90,41 +119,23 @@ The [pcg paper](https://www.pcg-random.org/pdf/hmc-cs-2014-0905.pdf).
 [PractRand :simple-github:](https://pracrand.sourceforge.net)
 
 
-## SMC and MCMC links
+### ML
 
-[Particles :simple-github:](https://github.com/nchopin/particles) Python library for SMC
+[Probabilistic Machine Learning book 1](https://probml.github.io/pml-book/book1.html)
 
-[An Introduction to Sequential Monte Carlo](https://link.springer.com/book/10.1007/978-3-030-47845-2)
+[Probabilistic Machine Learning book 2](https://probml.github.io/pml-book/book2.html)
+
+### Probabilistic Graphical Models
+
+[Lectures on Graphical Models](http://web.math.ku.dk/~lauritzen/papers/gmnotes.pdf)
+by Steffen L. Lauritzen.
+
+[Graphical Models, Exponential Families, and Variational Inference](https://people.eecs.berkeley.edu/~wainwrig/Papers/WaiJor08_FTML.pdf)
+by Martin J. Wainwright and Michael I. Jordan.
+
+[Lecture Notes](https://perso.ens-lyon.fr/antoine.barrier/en/documents/lecture_notes/MVA_PGM_course.pdf) by Antoine Barrier.
 
 
-[Feynman-Kac models and interacting particle systems](https://people.bordeaux.inria.fr/pierre.delmoral/simulinks.html)
-links by Pierre Del Moral
-
-Arnaud Doucet
-[Sequential Monte Carlo Methods & Particle Filters Resources](https://www.stats.ox.ac.uk/~doucet/smc_resources.html)
-
-[Stochastic Simulation](http://people.maths.ox.ac.uk/~gilesm/mc/stoch_sim/) page by Mike Giles
-
-
-[Chopin et al blog](https://statisfaction.wordpress.com)
-
-## Topology links
-
-I feel strongly for the books by Dugundji and Munkres and when it comes to point set topology.
-It's too bad that Dugundji's book is out of print and Munkres book has been converted
-into some new internation edition by the publisher.
-
-[Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html) by Allen Hatcher.
-
-[Computational Topology For Data Analysis](https://www.cs.purdue.edu/homes/tamaldey/book/CTDAbook/CTDAbook.html)
-
-### Persistent Homology libraries
-
-[Ripser :simple-github:](https://github.com/Ripser/ripser)
-
-[Ripser++ :simple-github:](https://github.com/simonzhang00/ripser-plusplus)
-
-[giotto-ph :simple-github:](https://github.com/giotto-ai/giotto-ph)
 
 
 

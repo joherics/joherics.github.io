@@ -44,13 +44,17 @@ threading and concurrency models in C++, Kotlin, and Java.
 
 
 ## Current projects
-I'm currently looking at how one can exploit multicore parallelism to speed up persistent homology
-computations on modern CPUs. My starting point is the
-sequential [Ripser :simple-github:](https://github.com/Ripser/ripser)
-code for computation Vietoris-Rips peristent homology barcodes.
+
+
+### Importance Sampling and Large Deviations
 
 
 
+### cloxpp - A Lox compiler/interpreter/bytecode VM written in C++
+
+
+
+### Random Number Generation for Heterogeneous Computing
 Random number generation, and random variates is a key component in monte carlo methods,
 numerical algorithms,
 and many simulation algorithms.

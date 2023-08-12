@@ -4,7 +4,8 @@ title: Projects
 
 # Current Projects
 
-## cloxpp
+
+## [:simple-github: cloxpp](https://github.com/Ripser/ripser)
 An implementation of a compiler, virtual machine, and bytecode interpreter for the lox programming
 language. Based on the later chapters of the book [Crafting Interpreters](https://craftinginterpreters.com/) by Robert
 Nystrom, however written entirely in modern C++ instead of C (with an object oriented design).
@@ -18,18 +19,32 @@ including:
 * C++ interoperability and a standard library written using this which expoeses optimized
 C++ implementations of a list/array/dictionary.
 
-## Master's Thesis
+## Large Deviations, Rare Events, and Required Bounds in Importance Sampling
+I'm currently writing my master's thesis in mathematics. The main objective of study in this project is importance sampling and effective bounds to limit the sample size required. The work is based on results from the
+two articles
 
+- [:simple-arxiv: Large deviations for weighted empirical measures arising in importance sampling](https://arxiv.org/abs/1210.2251)
 
+- [:simple-arxiv: The sample size required in importance sampling](https://arxiv.org/abs/1511.01437)
 
 
 # Previous Projects
 
-## Bachelor's Thesis (pure math)
+## [:fontawesome-solid-file-pdf:Computation of Vietoris-Rips Persistence Barcodes A Performance Study](documents/project_course_hpc_persistent_homology.pdf)
+
+I looked at how one can exploit multicore parallelism to speed up persistent homology
+computations on modern CPUs. By comparing the curent state of the art
+sequential [Ripser :simple-github:](https://github.com/Ripser/ripser)
+code for computating Vietoris-Rips peristent homology barcodes with the lock free algorithm
+presented in the paper [Towards Lockfree Persistent Homology](https://dl.acm.org/doi/10.1145/3350755.3400244)
+
+
+## Regularity of Semilinear Elliptic PDEs
 [:fontawesome-solid-file-pdf: Regularity of semilinear elliptic partial differential equations with critical Sobolev exponents ](https://www.diva-portal.org/smash/get/diva2:1334760/FULLTEXT01.pdf)
 
-My bachelor's thesis on the topic of weak solutions of semilinear elliptic
-equations and their regularity properties. Where the main theorem is the following
+My bachelor's thesis (in pure mathematics) on the topic of weak solutions of semilinear elliptic
+partial differential equations and their regularity properties. The main result is the following
+theorem.
 
 Let $\Omega$ be of class $C^2$, $v:\Omega \to \mathbb{R}$, and $\mathbf{B}(x,v):\Omega\times\mathbb{R} \to \mathbb{R}$. If $|\mathbf{B}(x,v)| \leq |v(x)|^\gamma$, for some $\gamma < \frac{2}{n-2}$ and $g\in W^{2,2}(\Omega)$, then there exists a solution $u \in W^{1,2}(\Omega)$ to the equation
 
