@@ -17,6 +17,7 @@ title: Languages
 
 - [:material-web: C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) C++ core guidelines maintained by Bjarne Stroustrup and Herb Sutter.
 
+- [:simple-github: cppexamples](https://github.com/wertysas/cppexamples) Examples of various c++ idioms, patterns, and STL functionality.
 
 ### Books :books:
 I've read a ton of books on C++, these are the few which I

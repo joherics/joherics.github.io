@@ -1,12 +1,18 @@
 site_name: Random Bits
 theme:
   name: material
+  palette:
+    scheme: default
+    primary: blue grey
+    accent: green
   features:
     - navigation.instant
     - navigation.tracking
     # Tabs for navigating on header of page sticky -> always visible
     - navigation.tabs
     - navigation.tabs.sticky
+  font:
+    text: Roboto #Open Sans
 
 markdown_extensions:
   # Code display

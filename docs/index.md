@@ -1,45 +1,25 @@
 # Random Bits
 
-This is my collection useful material/resources which I tend to revisit, mostly
-related to mathematics, scientific computing, and algorithms. It's very much a work
-in progress.
+This site is my collection of useful material/resources which I tend to revisit.
+It's all about
+
+* [Mathematics](math.md)
+
+* [Scientific and High Performance Computing](math.md)
+
+* [C++ and CUDA](languages.md)
+
 
 
 ## About me
 
-I'm currently a M.Sc. student at KTH, in Computer Science, specializing in 
-Scientific Computing, as the final part of my Engineering Physics degree (Civilingenjör i Teknisk
-Fysik).
-I'm also M.Sc. student in Mathematics at Stockholm University.
-Previously I worked for 2 years as a Research Engineer working on indoor positioning systems for mobile devices. Before that I spent most of my time studying mathematics though my formal undergraduate education
-is in Engineering Physics, and I've also taken courses in Business and Economics at
-Stockholm School of Economics.
+I did my undergraduate in Engineering Physics at KTH, Stockholm. Then I worked as a research engineer for 2 years. Currently I'm finishing two master's degrees in:
 
-I love working on problems where I can combine my knowledge in mathematics and computing
-to write/improve scientific sofware. But I also have an interest in pure mathematics.
-My primary areas of interest:
+* Mathematics - Specializing in Analysis, PDEs and Probability Theory. Writing my theses on Large Deviations.
 
+* Computer Science - Specializing in High Performance Computing. Writing my theses on Random Number Generation on GPUs.
 
-* Partial Differential Equations - Mostly from a pure mathematics perspective, I've
-especially worked with existence and regularity theory of elliptic PDEs in Sobolev spaces.
-
-* Applied/Computational Statistics - Sequential Monte Carlo methods and other approximation
-methods for nonlinear systems with stochastic components.
-My interest in these methods started when I worked as a Research Enginner and has continued
-to grow since.
-
-* Pseudo Random Number Generation - My interest comes from using pseudo random number generators
-(prngs) in much of the software I have developed. There are intricacies hidden when
-working with prngs, especially in multithreaded and gpu settings if one wants reproducible
-results from the software.
-
-* Performance Engineering - I like to write fast code and perhaps the most important part
-in that process is profiling! I have profiled both sequential and parallel code, on my own
-machines and clusters.
-
-* Parallel Programming - I have experience with OpenMP and MPI and have programmed code which
-ran on multiple nodes in clusters. I also have some experience with more traditional
-threading and concurrency models in C++, Kotlin, and Java.
+For more details see my [about page](about.md)
 
 
 
