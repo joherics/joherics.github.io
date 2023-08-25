@@ -20,8 +20,8 @@ title: Languages
 - [:simple-github: cppexamples](https://github.com/wertysas/cppexamples) Examples of various c++ idioms, patterns, and STL functionality.
 
 ### Books :books:
-I've read a ton of books on C++, these are the few which I
-find to be both excellent and fairly up to date with modern C++.
+I've read a ton of books on C++, these are the books which I
+find to be both excellent and (more or less) up to date with modern C++.
 
 - [The C++ Programming Language](https://www.stroustrup.com/4th.html)
 A very thorough guide/reference of modern C++, which covers most of the language. I really like this book!
@@ -34,19 +34,6 @@ in OpenMP, MPI or other resources on parallel or distributed programming I sugge
 my recommended resources on my [computing page](computing.md)
 
 
-
-### CRTP and mixins
-The **c**uriosly **r**ecurring **t**emplate **p**attern, or CRTP for short.
-
-```c++
-template <typename Derived>
-class Base {
-};
-
-template <typename T>
-class Derived : public Base<Derived<T>> {
-};
-```
 
 ### multidimensional array indexing (prior to mdspan)
 Let $A$ be a $m\times n$ matrix ($m$ rows and $n$ columns).
