@@ -65,7 +65,7 @@ I would suggest looking at Howard Hinnants [:simple-github: short_alloc.h](https
 and also his [:material-web: Allocator Boilerplate](https://howardhinnant.github.io/allocator_boilerplate.html) page which contains the skeleton for
 a C++11 standard compliant allocator. Note! However that C++17 allocator reduces this even further.
 
-Article series on the website [gingerBill](www.gingerbill.org). Nice articles covering the most commonly used allocation strategies, code in C.
+Article series on the website [gingerBill](http://www.gingerbill.org). Nice articles covering the most commonly used allocation strategies, code in C.
 
 * [:octicons-file-16: Part 1 Overview/Background](http://www.gingerbill.org/article/2019/02/01/memory-allocation-strategies-001/)
 * [:octicons-file-16: Part 2 Linear/Arena Allocators](http://www.gingerbill.org/article/2019/02/08/memory-allocation-strategies-002/)

@@ -5,9 +5,9 @@ It's all about
 
 * [Mathematics](math.md)
 
-* [Scientific and High Performance Computing](math.md)
+* [Scientific and High Performance Computing](computing.md)
 
-* [C++ and CUDA](languages.md)
+* [C++ and CUDA](cpp.md)
 
 
 
