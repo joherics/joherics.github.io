@@ -1,7 +1,7 @@
-# Random Bits
+#  Home
 
-This site is my collection of useful material/resources which I tend to revisit.
-It's all about
+This is my collection of of useful material that I tend to revisit. It's simply a connection
+of random bits related to:
 
 * [Mathematics](math.md)
 
@@ -15,7 +15,7 @@ It's all about
 
 I did my undergraduate in Engineering Physics at KTH, Stockholm. Then I worked as a research engineer for 2 years. Currently I'm finishing two master's degrees in:
 
-* Mathematics - Specializing in Analysis, PDEs and Probability Theory. Writing my theses on Large Deviations.
+* Pure Mathematics - Specializing in Analysis, PDEs and Probability Theory. Writing my theses on Large Deviations.
 
 * Computer Science - Specializing in High Performance Computing. Writing my theses on Random Number Generation on GPUs.
 

@@ -87,13 +87,28 @@ reference implementation which is part of Kokkos and available at github [:simpl
 **References**
 
 - [:octicons-file-16: mdspan proposal](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/p0009r16.html)
-- [:simple-youtube: Multidimensional C++](https://youtu.be/aFCLmQEkPUw) CppNorth 2022 talk by Bryce Adelstein Lelbach, the best mdspan overview/introduction I have found.
+- [:simple-youtube: Multidimensional C++](https://youtu.be/aFCLmQEkPUw) CppNorth 2022 talk by Bryce Adelstein Lelbach, the best mdspan overview/introduction I have found on how to actually use it.
 
 
 
-## Allocators
+## Memory and Allocators
 
-Allocator stuff ...
+### Object Size and ``sizeof``
+The size of a an object of type T can be found by using the operator ``sizeof(T)``.
+It's a constant expression which resturns the number of bytes of ``T`` as  a``size_t``.
+A **byte is at least 8 bits, but may be larger** (architecture-dependent) and the number of bits per
+byte is stored in the macro ``CHAR_BIT`` defined in the ``<climits>`` header.
+
+Compileris responsible of
+
+```c++
+template<typaname T>
+void print_class() {
+    std::cout << "The size of class: " << typeid(T).name() << "is: " << sizeof(T) << " bytes\n"
+}
+```
+
+### Object Alignment, ``alignof`` and ``alignas``
 
 
 ## CUDA

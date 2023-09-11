@@ -17,6 +17,19 @@ theme:
   font:
     text: Roboto #Open Sans
 
+nav:
+  - Home:
+    - index.md
+    - about.md
+  - Math:
+    - math.md
+  - Computing:
+    - algorithms.md
+    - computing.md
+  - Languages and Tools:
+    - cpp.md
+    - python.md
+
 markdown_extensions:
   # Code display
   - pymdownx.highlight:
@@ -41,18 +54,6 @@ markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:materialx.emoji.twemoji
       emoji_generator: !!python/name:materialx.emoji.to_svg
-nav:
-    - About me:
-      - index.md
-      - about.md
-    - Math:
-      - math.md
-    - Computing:
-      - algorithms.md
-      - computing.md
-    - Languages and Tools:
-      - cpp.md
-      - python.md
 
 
 
