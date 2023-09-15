@@ -2,6 +2,198 @@
 title: Scientific Computing
 ---
 
+# Performance Models
+
+
+## Matrix-Matrix Multiply
+```c
+for (i=0; i<n; i++) {
+  for (j=0; j<n; j++) {
+    for (k=0; k<n; k++) {
+        C[i][j] += A[i][k] * B[k][j]
+    }
+    
+  }
+}
+
+```
+This algorithm has $n^3$ floating point operations.
+
+
+# Parallelism and Multicore CPUs
+
+## Speedup
+Speedup $S$ can be defined as
+$$ S = \frac{T_B}{T} $$
+Where $T_B$ is the baseline and $T$ is the measured execution of the code. For parallel algorithms and applications one is usually interested to the speedup with respect to  the number of processors or threads, $p$, in comparison to the execution time for 1 processor. In this case we have
+$$ S = \frac{T_1}{T_p}. $$
+
+It is possible that $S > p$, for memory bound computations. A perfect example is if $M$ is the total memory usage by the memory
+
+
+## Multicore
+Some resources are shared between the cores.
+* Larger Caches
+* Often memory bandwidth is a bottleneck, for shared caches and memory when all/many cores are used.
+
+## Process Vs Thread
+
+### Thread
+A thread consists of
+* a program counter
+* a stack
+* registers 
+Thread are typically lightweight, with low overhead
+
+### Process
+
+A process has
+
+# OpenMP
+To use OpenMP we must include the openmp header
+
+
+## Basic Functions
+```c
+// to be compiled with -fopenmp on gcc
+#include "omp.h" // or <omp.h>
+
+// Sets the default number of threads used for subsequent parallel regions
+void omp_set_num_threads(int num_threads);
+
+
+// Returns the thread number between 0 and num_threads
+int omp_get_thread_num();
+
+
+// returns the number of threads in the team.
+int omp_get_num_threads();
+
+
+// returns time from a reference point measured in seconds.
+// used for timing blocks of code.
+double omp_get_wtime();
+```
+
+
+## Compiler Directives
+```c
+#pragma omp parallel
+{
+// Code inside this scope will be executed by each thread.
+} // end of parallel region
+
+
+# pragma omp parallel for
+
+```
+
+As an example the function below will set the threads to be used to $n$ and print
+Hello World $n$ times, once from each thread.
+```c
+#include <omp.h>
+#include <stdio.h>
+
+void hello_world(int n_threads) {
+  omp_set_num_threads(n_threads);
+  #pragma omp parallel
+  {
+  int thread_id = omp_get_thread_num(); // local variable, each thread has its copy.
+  printf("Hello World, this is thread %d\n", thread_id); // will be printed once by
+  }
+}
+```
+
+
+
+
+
+## Distributed memory computing and MPI
+A simple performance model for the time to move data between nodes
+
+$$ T = s + rn, \quad s=latency, \quad r=\frac{1}{bandwidth}, \quad n=length. $$
+
+On modern HPC systems
+* latency $s \approx 1-10$ $\mu$sec.
+* bandwidth $\approx 0.1-10$ GB/s.
+
+This is a very simple model but is often enough.
+
+
+
+## Groups and Processes
+
+A group is a collection of processes. Messages in MPI is sent and received in a **context** (the same context). A group and a context constitute a **communicator**. The **default communicator**
+MPI_COMM_WORLD has the group which contains all initial processes. The rank of a process is relative to the group.
+
+### MPI Basic Blocking - Sending
+```c
+MPI_Send(start, count ,datatype, dest, tag, comm);
+start - memory/start address of the variable/array
+count - length of memory buffer e.g. 1 if single val or array length
+datatype - MPI datatype corresponding to data
+dest - rank of process which the buffer is sent to given the communicator comm
+tag - message ID
+comm - communicator of the group
+```
+The **buffer** is the memory we are sending e.g. what's described by start, count, and datatype.
+The **buffer** memory can be used safely from the process sending once the function MPI_Send has returned.
+
+Thus sending a float to the process with rank 1 in MPI_COMM_WORLD is done by
+```c
+MPI_Send(&a, 1, MPI_FLOAT, 1, 0, MPI_COMM_WORLD);
+```
+
+### MPI Basic Blocking - Receiving
+
+```c
+MPI_Recv(start, count, datatype, source, tag, comm, status)
+start - memory/start address of the variable/array to write to
+count - length of memory buffer e.g. 1 if single val or array length
+datatype - MPI datatype corresponding to data
+source - rank of process which is sending given the communicator comm
+tag - message ID
+comm - communicator of the group
+status - more information
+```
+This function waits until there is a message from source with a matching ta and writes
+this to the buffer. MPI_ANY_SOURCE can be used to specify that messages can come from any process. It is possible to receive a message with lower count than, however a larger count will result in an error.
+
+Example of receiving a message like the one sent above from process 0 to rank 1 in MPI_COMM_WORLD is done by
+```c
+MPI_Recv(&b, 1, MPI_FLOAT, 0, 0, MPI_COMM_WORLD, /status);
+```
+
+
+
+
+
+## Python Plots
+```python
+import matplotlib.pyplot as plt
+from matplotlib import rcParams
+
+
+
+# Font size Update
+rcParams.update({'font.size': 20})
+
+xlabel = 'Number of particles: N'
+ylabel = 'Execution time (s)'
+fig, ax = plt.subplots(figsize=(16, 10))
+title = 'N-body simulation execution times'
+ax.set_xlabel(xlabel)
+ax.set_ylabel(ylabel)
+plt.grid(True, which="both")
+ax.set_xticks(N, minor=True)
+ax.errorbar(N, nbody_t, yerr=nbody_std, marker='o', linestyle=":", linewidth=2.0, label='nbody reduced')
+ax.plot(N, [reduced_model(n) for n in N], marker='o', linestyle=":", linewidth=2.0, label='nbody reduced (simple estimate)') # simple model 
+ax.legend()
+fig.suptitle(title)
+fig.tight_layout()
+#fig.savefig("figures/stream_"+stream_type+".pdf", format="pdf")
+plt.show()
+```
 
 
 

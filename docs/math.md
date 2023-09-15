@@ -58,7 +58,7 @@ I'm merging into one large reference text at the moment.
 ### Topology
 I feel strongly for the books by Dugundji and Munkres and when it comes to point set topology.
 It's too bad that Dugundji's book is out of print and Munkres book has been converted
-into some new internation edition by the publisher.
+into some new international edition by the publisher.
 
 [Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html) by Allen Hatcher.
 
@@ -73,7 +73,15 @@ into some new internation edition by the publisher.
 [giotto-ph :simple-github:](https://github.com/giotto-ai/giotto-ph)
 
 ### Analysis Resources
-[Real Analysis for Graduate Students](https://bass.math.uconn.edu/real.html) by Richard Bass
+
+Juha Kinnunen (Aalto University) has written fantastic lecture notes on measure theory and real analysis.
+I think that he manages to describe the fundamental ideas and concepts much better
+than most textbooks in the field. They are available for free at the lecture notes section
+which can be found on his [website](https://sites.google.com/view/jkkinnun/home).
+
+- [Measure and Integral](https://math.aalto.fi/~jkkinnun/files/measure_and_integral.pdf)
+- [Real Analysis](https://math.aalto.fi/~jkkinnun/files/real_analysis.pdf)
+
 
 [Gerald Teschl's webpage](https://www.mat.univie.ac.at/~gerald/ftp/index.html#ln)
 

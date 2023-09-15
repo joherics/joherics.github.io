@@ -101,6 +101,9 @@ byte is stored in the macro ``CHAR_BIT`` defined in the ``<climits>`` header.
 
 Compileris responsible of
 
+
+### Object Alignment, ``alignof`` and ``alignas``
+
 ```c++
 template<typaname T>
 void print_class() {
@@ -108,7 +111,16 @@ void print_class() {
 }
 ```
 
-### Object Alignment, ``alignof`` and ``alignas``
+### Checking if a pointer points to memory inside a region
+Comparing pointer's can be tricky. There is good blog post which show the
+intriciacies of pointer comparisons and memory regions by Raymon Chen:
+* [How to check if a pointer is in a range of memory](https://devblogs.microsoft.com/oldnewthing/20170927-00/?p=97095)
+
+In C++ there i s a nice solution to the problem, using function objects from the
+``<functional>`` header. The ``std::less`` and ``std::greater`` function objects
+are guaranteed produce a strict total order for pointer types ``T*`` even if the ``<`` operator
+does not. See [std::less cppreference](https://en.cppreference.com/w/cpp/utility/functional/less)
+and the pages for the other functional comparison operators.
 
 
 ## CUDA
