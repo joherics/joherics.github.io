@@ -2,30 +2,16 @@
 title: Scientific Computing
 ---
 
-# Performance Models
-
-
-## Matrix-Matrix Multiply
-```c
-for (i=0; i<n; i++) {
-  for (j=0; j<n; j++) {
-    for (k=0; k<n; k++) {
-        C[i][j] += A[i][k] * B[k][j]
-    }
-    
-  }
-}
-
-```
-This algorithm has $n^3$ floating point operations.
-
 
 # Parallelism and Multicore CPUs
 
 ## Speedup
 Speedup $S$ can be defined as
+
 $$ S = \frac{T_B}{T} $$
+
 Where $T_B$ is the baseline and $T$ is the measured execution of the code. For parallel algorithms and applications one is usually interested to the speedup with respect to  the number of processors or threads, $p$, in comparison to the execution time for 1 processor. In this case we have
+
 $$ S = \frac{T_1}{T_p}. $$
 
 It is possible that $S > p$, for memory bound computations. A perfect example is if $M$ is the total memory usage by the memory
@@ -33,6 +19,7 @@ It is possible that $S > p$, for memory bound computations. A perfect example is
 
 ## Multicore
 Some resources are shared between the cores.
+
 * Larger Caches
 * Often memory bandwidth is a bottleneck, for shared caches and memory when all/many cores are used.
 
@@ -40,14 +27,16 @@ Some resources are shared between the cores.
 
 ### Thread
 A thread consists of
+
 * a program counter
 * a stack
 * registers 
+
 Thread are typically lightweight, with low overhead
 
 ### Process
 
-A process has
+A process on the other hand ...
 
 # OpenMP
 To use OpenMP we must include the openmp header
@@ -302,9 +291,8 @@ here can help you on your path.
 
 **Whenever I see someone quote Knuth on Stack Overflow I raise my eyebrows.** I'm a true admirer of
 Knuth and his contributions to Computer Science, Mathematics, and Scientific/Professional Typesetting.
-Due to Knuths (and some of his works fame, e.g. TAOCP) there are quite a few people who reference
+Due to Knuths and some of his works fame, e.g. TAOCP, there are quite a few people who reference
 his works without having read them. This is often the case when people reference TAOCP
 on Stack Overflow. I've personally read most of volume 2 of TAOCP, and several
 sections from other volumes and it's a heavy read (this is coming from a pure mathematician).
-
 

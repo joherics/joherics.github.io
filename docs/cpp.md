@@ -72,17 +72,11 @@ take this into account. The **leading dimension** of $A$ is defined as the colum
 of the super-matrix $M$ if $M$ is row/column-major.
 
 
-
-
-
-
 ### mdspan
 
 The multidimensioanl span, i.e. **mdspan** is part of C++ 23 standard library, however there is
-reference implementation which is part of Kokkos and available at github [:simple-github: mdspan](https://github.com/kokkos/mdspan).
-```c++
-    
-```
+reference implementation which is part of Kokkos and available at github [:simple-github: mdspan](https://github.com/kokkos/mdspan). Anyone who has worked with optimizing linear algebra kernels or simply used the
+BLAS api will understand the value of this.
 
 **References**
 
@@ -99,7 +93,7 @@ It's a constant expression which resturns the number of bytes of ``T`` as  a``si
 A **byte is at least 8 bits, but may be larger** (architecture-dependent) and the number of bits per
 byte is stored in the macro ``CHAR_BIT`` defined in the ``<climits>`` header.
 
-Compileris responsible of
+Compiler is responsible of
 
 
 ### Object Alignment, ``alignof`` and ``alignas``
@@ -133,6 +127,8 @@ These are links to material/references on CUDA which I find useful:
 - [CUDA Toolkit Documentation v12.0](https://docs.nvidia.com/cuda/index.html)
 
 - [CUDA quick reference by Mark Gates](https://icl.utk.edu/~mgates3/docs/cuda.html)
+
+- [Mike Giles Cuda Course Page](https://people.maths.ox.ac.uk/~gilesm/cuda/index.html)
 
 ### CUDA types
 Cuda contains predefined vector types with 1-4 variables of the following primitve types:

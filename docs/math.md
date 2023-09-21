@@ -43,15 +43,6 @@ from a variety of graduate and advanced undergraduate courses I have read, which
 I'm merging into one large reference text at the moment.
 
 
-## Favourite Articles
-
-- [Tensors in Computations](https://arxiv.org/abs/2106.08090)
-
--
-
--
-
--
 
 ## Useful Resources and Links
 
@@ -62,7 +53,8 @@ into some new international edition by the publisher.
 
 [Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html) by Allen Hatcher.
 
-[Computational Topology For Data Analysis](https://www.cs.purdue.edu/homes/tamaldey/book/CTDAbook/CTDAbook.html)
+[Literature survey on Persistent Homology computation](documents/literature_survey_persistent_homology.pdf)
+by me.
 
 ### Persistent Homology libraries
 

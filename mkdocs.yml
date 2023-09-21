@@ -21,6 +21,7 @@ nav:
   - Home:
     - index.md
     - about.md
+    - projects.md
   - Math:
     - math.md
   - Computing:

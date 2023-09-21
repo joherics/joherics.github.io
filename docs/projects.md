@@ -31,7 +31,23 @@ Let $\Omega$ be of class $C^2$, $v:\Omega \to \mathbb{R}$, and $\mathbf{B}(x,v):
 
 
 
-## Code Projects
+## Computing Projects
+
+### Random Number Generation for Heterogeneous Computing
+Random number generation, and random variates is a key component in monte carlo methods,
+numerical algorithms,
+and many simulation algorithms.
+There are interesting questions in this topic both from
+a mathematical perspective, with regards to testing of RNGs, but also when it computes
+to computing. Especially on accelerators, where methods previously discarded as
+slow are faster on GPUs than the state of the art methods for CPUs. An example of
+this can be found in chapter 37 of Nvidia's [GPU Gems 3](https://developer.nvidia.com/gpugems/gpugems3/part-vi-gpu-computing/chapter-37-efficient-random-number-generation-and-application).
+
+I'm looking at RNGs from two perspectives. The first one is concerned with the performance of
+generators and random deviates, on GPUs. The second is about the look ahead possibilites in
+generators and how to split up generators between threads and even machines in a way that
+can be reproduced on a different system. Doing so may even lead to worse performance, but I think it's a very important from a reproducibility perspective, which sometimes tend to be forgotten today.
+
 
 ### [:simple-github: cloxpp](https://github.com/wertysas/cloxpp)
 An implementation of a compiler, virtual machine, and bytecode interpreter for the lox programming
