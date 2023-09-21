@@ -1,12 +1,35 @@
 site_name: Random Bits
 theme:
   name: material
+  palette:
+    scheme: default
+    primary: blue grey
+    accent: green
   features:
     - navigation.instant
     - navigation.tracking
     # Tabs for navigating on header of page sticky -> always visible
     - navigation.tabs
     - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+  font:
+    text: Roboto #Open Sans
+
+nav:
+  - Home:
+    - index.md
+    - about.md
+    - projects.md
+  - Math:
+    - math.md
+  - Computing:
+    - algorithms.md
+    - computing.md
+  - Languages and Tools:
+    - cpp.md
+    - python.md
 
 markdown_extensions:
   # Code display
@@ -32,6 +55,8 @@ markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:materialx.emoji.twemoji
       emoji_generator: !!python/name:materialx.emoji.to_svg
+
+
 
 extra_javascript:
   - javascripts/mathjax.js
