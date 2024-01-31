@@ -18,15 +18,15 @@ theme:
     text: Roboto #Open Sans
 
 nav:
-  - Home:
+  - About Me:
     - index.md
-    - about.md
     - projects.md
   - Math:
     - math.md
-  - Computing:
-    - algorithms.md
+  - Scientific Computing:
     - computing.md
+  - Algorithms and Data Structures:
+    - algorithms.md
   - Languages and Tools:
     - cpp.md
     - python.md

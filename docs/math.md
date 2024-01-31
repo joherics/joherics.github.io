@@ -44,17 +44,32 @@ I'm merging into one large reference text at the moment.
 
 
 
-## Useful Resources and Links
+## Resources, Links and Papers I enjoy
 
+
+###
+
+Varadarajan, V. S. (1958). Weak Convergence of Measures on Separable Metric Spaces. Sankhyā: *The Indian Journal of Statistics* (1933-1960), 19(1/2), 15–22. http://www.jstor.org/stable/25048364
 ### Topology
-I feel strongly for the books by Dugundji and Munkres and when it comes to point set topology.
-It's too bad that Dugundji's book is out of print and Munkres book has been converted
-into some new international edition by the publisher.
 
-[Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html) by Allen Hatcher.
+Furstenberg, H., Weiss, B. Topological dynamics and combinatorial number theory. *J. Anal. Math.* **34**, 61–85 (1978). https://doi.org/10.1007/BF02790008
 
-[Literature survey on Persistent Homology computation](documents/literature_survey_persistent_homology.pdf)
-by me.
+### Topological Data Analysis
+Three great overview articles:
+
+Carlsson, Gunnar. 2009. “Topology and Data.” *Bulletin of the American
+Mathematical Society* 46 (2): 255–308.
+
+Ghrist, Robert. 2008. “Barcodes: The Persistent Topology of Data.”
+*Bulletin of the American Mathematical Society* 45 (1): 61–75.
+
+
+Otter, Nina, Mason A. Porter, Ulrike Tillmann, Peter Grindrod, and
+Heather A. Harrington. 2017. “<span class="nocase">A roadmap for the
+computation of persistent homology</span>.” *EPJ Data Science* 6 (1).
+<https://doi.org/10.1140/epjds/s13688-017-0109-5>.
+
+
 
 ### Persistent Homology libraries
 
