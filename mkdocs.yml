@@ -1,9 +1,10 @@
 site_name: Random Bits
 theme:
   name: material
+  favicon: images/cute-owl-math.png
   palette:
     scheme: default
-    primary: blue grey
+    primary: black
     accent: green
   features:
     - navigation.instant

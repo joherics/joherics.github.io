@@ -1,7 +1,7 @@
 #  Home
 
-This is my collection of of useful material that I tend to revisit. Here you
-can find interesting stuff related to
+This is my collection of of useful material that I like and some of my work. Maybe
+you find something interesting related to math, scientific computing, C++, or  compilers.
 
 It is very much a work in progress!
 
@@ -17,14 +17,14 @@ software. Currently I'm finishing two master's degrees in:
 * Pure Mathematics - Specializing in Analysis, PDEs and Probability Theory. Writing my theses on Large Deviations.
 * Computer Science - Specializing in High Performance Computing.
 
+Lately I've also dabbled in compiler theory and implementation.
 Have a look at some of my projects and texts below if you want if you want to get a sense of what I like.
 
 
 ### Mathematics
 
 [:fontawesome-solid-file-pdf: **Regularity of semilinear elliptic partial differential equations with critical Sobolev exponents**](https://www.diva-portal.org/smash/get/diva2:1334760/FULLTEXT01.pdf) (B.Sc. thesis)  
-Proves existence and \(C^2\) regularity for a class of semilinear elliptic PDEs in
-Sobolev spaces.
+Proves existence for a class of semilinear elliptic PDEs in Sobolev spaces.
 
 
 [:fontawesome-solid-file-pdf: **Weak Solutions of PDEs**](documents/weak_solutions_of_pdes.pdf)  
@@ -59,15 +59,9 @@ Also adds functionality not covered by Nystrom, including:
 
 * Custom Memory Manager with custom allocator support (I have played around with object pools for common object sizes).
 
-* A minimal standard libary providing C++ implementations of list, array, and dictionary classes.
-
-[:simple-github: **TSP2PY**](https://github.com/wertysas/TSP2PY)  
-A test runner for all symmetric Travelling Salesman Problems from TSPLIB written
-in python. A CLI for measuring how many % within the optimal path of the problem
-the solution of the provided executable is.
-
 
 ### Primary Interests
+I love working on problems where I can combine my knowledge in mathematics and computing to write/improve scientific sofware. But I also have an interest in pure matehmatics. My primary areas of interest are:
 
 **Mathematics**  
 Probability Theory, especially Large Deviations and
@@ -75,23 +69,12 @@ its applications to Stochastic Simulations and rare events. PDEs, existence
 and regularity of weak solutions.
 
 **Monte Carlo Methods & Random Number Generation**  
-I've developed Monte Carlo algorithms and 
-
-
-My interest comes from using pseudo random number generators
-(prngs) in much of the software I have developed. There are intricacies hidden when
-working with prngs, especially in multithreaded and gpu settings if one wants reproducible
-results from the software.
+Esepcially Sequential Monte Carlo and filtering applications.
+Interested in PRNGs especially for multithreaded and gpu settings,
+both from reproducibility and performance perspective.
 
 **Scientific Computing & Parallell Programming**  
-I have experience with CUDA, OpenMP and MPI and have programmed code which
-ran on multiple nodes in clusters. I also have some experience with more traditional
-threading and concurrency models in C++, Kotlin, and Java.
+Optimization of scientific software and parallell algorithms.
 
 **Compilers**  
-
-
-**AI and Machine Learning**  
-It's just applied Math and CS! But you gotta have some AI-related buzzwords on
-you site! (right?). LLMs, Generative AI, etc.
-
+Compilers, virtual machines, memory allocation and GC strategies.

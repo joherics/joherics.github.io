@@ -13,12 +13,15 @@ bashing some poor fellow with the answers:
 But someone has to write the code for these libraries, and what if you're just
 interested in optimizing the code. Perhaps, you find it interesting (like me)
 to optimize and write efficient code. **Here is a collection of good
-resources that I wish I knew about when starting out.**
+resources that I wish I knew about when I was starting out with optimization and performance engineering.**
 
-Who am I to give this advice? I'm by no means an expert on any of these topics,
-however I'm currently finishing (writing my thesis at the moment) master's degree in CS specializing in High Performance Computing
-and have attended summer schools, in High Performance Computing and CUDA programming,
-and tutorials at the SC conference.
+Who am I to give this advice? I'm by no means an expert but I've taken several courses in HPC
+and CUDA as part
+of my master's degree in CS (Specializing in High Performance Computing)
+and have attended summer schools, in both HPC and CUDA programming.
+
+## Always Profile and Benchmark
+
 
 
 ## Three Layers of Performance
@@ -96,7 +99,112 @@ scorep g++ main.cpp -o a.out
 [MPICH documentation](https://www.mpich.org/static/docs/latest/)
 
 
-## Measuring execution times in C
+
+## General RNG reources
+
+**Good General Resources**  
+[Pierre L'Ecuyer's publications](https://www.iro.umontreal.ca/~lecuyer/papers.html)
+
+[xoshiro/xoroshiro](https://prng.di.unimi.it) - Sebastiano Vignas webpage
+
+[www.pcg-random.org](https://www.pcg-random.org) PCG family blog by Melissa O'neill.
+The [pcg paper](https://www.pcg-random.org/pdf/hmc-cs-2014-0905.pdf).
+
+[Pseudo Random Number Generators](https://www.agner.org/random/) - Agner fogs webpage.
+
+[prng google forum](https://groups.google.com/g/prng)
+
+
+**RNG Testing Libraries**  
+It's almost paradoxical that we can statistically test whether the output of an RNG is "random".
+I think Knuth covers some of the basic ideas of this theory pretty well in TAOCP vol. 2 ch. 2.
+However, these are two libraries I'm aware of are *"good"* and have used. People
+mention DieHarder as well, but it's not as extensive as these. The practrand documentation
+on sourceforge has some nice links. Note
+
+
+[TestU01 :simple-github:](https://github.com/umontreal-simul/TestU01-2009)
+
+[PractRand (sourceforge):](https://pracrand.sourceforge.net) (most extensive) **Note** the sourceforge url is
+[https://pracrand.sourceforge.net](https://pracrand.sourceforge.net) **without the t**.
+
+### Using TestU01 in C++
+Note that TestU01 is a C-library and expects a function pointer
+to a prng function. In C++ we generally have RNG classes.
+The following example shows how you can pass a pointer
+of a class method (operator() in this case)
+as a C function pointer and use TestU01 from C++.
+
+Here is a C++ implementaion of the KISS generator:
+```c++ title="kiss.hpp"
+#include <cstdint>
+
+using uint32 = std::uint32_t;
+
+// Marsaglia's KISS generator
+class KISS {
+private:
+    std::uint32_t x=123456789, y=362436000, z=521288629, c=7654321;
+    const uint64_t a = 698769069; //ULL; is this required
+    uint64_t t;
+public:
+    double random();
+    uint32_t operator()() {
+        x = 69069*x + 12345;
+        y ^= (y<<13);
+        y ^= (y>>17);
+        y ^= (y<<5);
+        t = a*z + c;
+        c = (t>>32);
+        return x+y+(z=t);
+    }
+};
+```
+
+The code below
+```c++ title="kiss_test.cpp"
+#include "kiss.hpp"
+
+extern "C" {
+#include "TestU01.h"
+}
+
+KISS *kiss_generator;
+KISS generator = KISS();
+
+extern "C" {
+unsigned int kiss_random() {
+    return kiss_generator->operator()();
+}
+}
+
+int main()
+{
+// Create TestU01 PRNG object for our generator
+kiss_generator = &generator;
+unsigned int (*C_generator) () = kiss_random;
+unif01_Gen *gen = unif01_CreateExternGenBits("KISS", C_generator);
+
+// Run the tests.
+bbattery_SmallCrush(gen);
+
+// Clean up.
+unif01_DeleteExternGenBits(gen);
+
+return 0;
+}
+
+```
+
+
+## Measuring execution times in C and C++
+### C++ and std::chrono
+Finally std::chrono got os operator and in C++ 20 we can
+now send a std::chrono::duration directly to an os!
+
+
+
+### C and sys/time.h
 Measuring execution times in C, quick and dirty!
 ``` c
 #include<sys/time.h>
@@ -123,26 +231,4 @@ printf("Execution time: %11.8f s (average over %d iterations)\n",
          (t2 - t1) / ((float)ITERATIONS), ITERATIONS);
 ```
 
-
-## When Stack Overflow is like [*The blind leading the blind*](https://en.wikipedia.org/wiki/The_blind_leading_the_blind)
-
-If you are interested in optimizing and writing efficient code (i.e. code that utilizes most out of
-the hardware it's running on), then Stack Overflow can be your biggest enemy. Oftentimes people
-comment on, and even answer, questions related to these topics, by quoting Knuth:
-
-*Premature optimization is the root of all evil*
-
-This is often followed by some rant about how you should profile your code or use a library (at least they got that
-somewhat right) with suggestions on how to profile using some outdated profiler. This can be very
-tiresome for someone who wants to learn more about how to write efficient code. Someone has to
-develop all these libraries (it's not all old Fortran 77). But don't despair
-there are great resources out there if you look elsewhere. Hopefully some of the resources I share
-here can help you on your path.
-
-**Whenever I see someone quote Knuth on Stack Overflow I raise my eyebrows.** I'm a true admirer of
-Knuth and his contributions to Computer Science, Mathematics, and Scientific/Professional Typesetting.
-Due to Knuths and some of his works fame, e.g. TAOCP, there are quite a few people who reference
-his works without having read them. This is often the case when people reference TAOCP
-on Stack Overflow. I've personally read most of volume 2 of TAOCP, and several
-sections from other volumes and it's a heavy read (this is coming from a pure mathematician).
 
