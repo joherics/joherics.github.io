@@ -1,5 +1,5 @@
 ---
-title: Algorithms & Data Structures
+title: CS & Compilers
 ---
 
 ## General Resources

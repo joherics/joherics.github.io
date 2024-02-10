@@ -1,7 +1,6 @@
 #  Home
 
-This is my collection of of useful material that I like and some of my work. Maybe
-you find something interesting related to math, scientific computing, C++, or  compilers.
+Welcome! here you may find something interesting related to math, scientific computing, C++, or  compilers.
 
 It is very much a work in progress!
 
