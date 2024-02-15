@@ -24,6 +24,8 @@ nav:
     - projects.md
   - Math:
     - math.md
+  - RNG:
+    - rng.md
   - Scientific Computing:
     - computing.md
   - CS & Compilers:

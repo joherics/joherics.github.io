@@ -1,12 +1,14 @@
 
-# C++
+# Languages
 
-## STL implementations
+## C++
+
+### STL implementations
 - [libstdc++](https://gcc.gnu.org/onlinedocs/libstdc++/latest-doxygen/index.html) GNU's C++ STL implementation.
 
 - [:material-github: libc++](https://github.com/llvm/llvm-project/tree/main/libcxx) Clang's C++ STL implementation.
 
-## Useful Links & Resources
+### Useful Links
 
 - [:material-web: hackingcpp](https://hackingcpp.com) Articles, Cheat Sheets and tutorials for modern C++ and standard library features.
 
@@ -16,7 +18,7 @@
 
 - [:simple-github: cppexamples](https://github.com/wertysas/cppexamples) Examples of various c++ idioms, patterns, and STL functionality.
 
-### Books :books:
+### Books
 I've read a ton of books on C++, these are the books which I
 find to be both excellent and (more or less) up to date with modern C++.
 
@@ -31,10 +33,6 @@ in OpenMP, MPI or other resources on parallel or distributed programming I sugge
 my recommended resources on my [computing page](computing.md)
 
 
-
-
-
-## Memory and Allocators
 
 ### Object Size and ``sizeof``
 The size of a an object of type T can be found by using the operator ``sizeof(T)``.
@@ -69,6 +67,16 @@ and the pages for the other functional comparison operators).
 
 
 
+## Python
+
+### Numpy
+ [From Python to Numpy](http://www.labri.fr/perso/nrougier/from-python-to-numpy/)
+
+
+
+### Matplotlib
+
+Matplotlib tutorial on [style sheets and rcParams](https://matplotlib.org/stable/tutorials/introductory/customizing.html)
 
 
 

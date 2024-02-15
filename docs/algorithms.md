@@ -2,6 +2,8 @@
 title: CS & Compilers
 ---
 
+## Compilers
+
 ## General Resources
 [Algorithms for modern hardware](https://en.algorithmica.org/hpc/) is an amazing online book
 on algorithms and data structures from the view point of modern architectures.

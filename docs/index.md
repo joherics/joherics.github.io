@@ -2,7 +2,9 @@
 
 Welcome! here you may find something interesting related to math, scientific computing, C++, or  compilers.
 
-It is very much a work in progress!
+I'm in the process of adding some more of my projects and links to articles and resources by others
+which I found useful and interesting.
+**It is very much a work in progress!**
 
 
 
@@ -19,6 +21,10 @@ software. Currently I'm finishing two master's degrees in:
 Lately I've also dabbled in compiler theory and implementation.
 Have a look at some of my projects and texts below if you want if you want to get a sense of what I like.
 
+When I'm not doing math or programming I enjoy being outdoors, especially in the mountains
+climbing and skiing. I love everything composed by Bach and Beethoven and have played the piano since I was five.
+Every now and then I play a game of DotA and used to be an immortal
+player (top 1%).
 
 ### Mathematics
 

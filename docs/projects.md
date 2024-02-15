@@ -60,9 +60,6 @@ including:
 
 * Custom Allocators for increased performance (Object pools for common object sizes).
 
-* C++ interoperability and a standard library written using this which expoeses optimized
-C++ implementations of a list/array/dictionary.
-
 
 ### [:fontawesome-solid-file-pdf:Computation of Vietoris-Rips Persistence Barcodes A Performance Study](documents/project_course_hpc_persistent_homology.pdf)
 
@@ -71,12 +68,4 @@ computations on modern CPUs. By comparing the curent state of the art
 sequential [:simple-github: Ripser](https://github.com/Ripser/ripser)
 code for computating Vietoris-Rips peristent homology barcodes with the lock free algorithm
 presented in the paper [Towards Lockfree Persistent Homology](https://dl.acm.org/doi/10.1145/3350755.3400244)
-
-
-
-### [:simple-github: TSP2PY](https://github.com/wertysas/TSP2PY)
-
-A test runner for all symmetric Travelling Salesman Problems from TSPLIB written
-in python. A CLI for measuring how many % within the optimal path of the problem
-the solution of the provided executable is.
 
