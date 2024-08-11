@@ -1,9 +1,7 @@
 # RNG
 
 
-## General RNG reources
-
-**Good General Resources**  
+### Good General Resources
 [Pierre L'Ecuyer's publications](https://www.iro.umontreal.ca/~lecuyer/papers.html)
 
 [xoshiro/xoroshiro](https://prng.di.unimi.it) - Sebastiano Vignas webpage
@@ -16,18 +14,27 @@ The [pcg paper](https://www.pcg-random.org/pdf/hmc-cs-2014-0905.pdf).
 [prng google forum](https://groups.google.com/g/prng)
 
 
-**RNG Testing Libraries**  
+### RNG Testing Libraries
 It's almost paradoxical that we can statistically test whether the output of an RNG is "random".
 I think Knuth covers some of the basic ideas of this theory pretty well in TAOCP vol. 2 ch. 2.
-However, these are two libraries I'm aware of are *"good"* and have used. People
-mention DieHarder as well, but it's not as extensive as these. The practrand documentation
-on sourceforge has some nice links. Note
+There are two libraries I'm aware of are *"good"* and have used:
 
 
 [TestU01 :simple-github:](https://github.com/umontreal-simul/TestU01-2009)
 
 [PractRand (sourceforge):](https://pracrand.sourceforge.net) (most extensive) **Note** the sourceforge url is
 [https://pracrand.sourceforge.net](https://pracrand.sourceforge.net) **without the t**.
+
+
+DieHarder is commonly reference in older articles but it's not as extensive as the two test suites above.
+The practrand documentation
+on sourceforge has some nice links. **Note that there are many bad libraries and much outdated advice
+out about RNGs and RNG quality readily available. I recommend reading one of the recent
+survey papers by L'Ecuyer for an overview.** An introduction to the theory of RNGs can also be found
+in section 2.4 of my [Master's thesis](documents/gamma_rng_on_gpus.pdf) and the many works
+referenced therein.
+
+
 
 ### Using TestU01 in C++
 Note that TestU01 is a C-library and expects a function pointer

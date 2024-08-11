@@ -1,14 +1,26 @@
 ---
+hide:
+    - navigation
+    - toc
 title: Math
 ---
 
-Here I share some of my math notes as well as links to some of my favourite articles,
-books, and math material I've stumbled upon. Hopefully they can be of use!
 
-## My texts and notes
+[:fontawesome-solid-file-pdf: **Large Deviations and Weak Convergence of Measures, with applications to Monte Carlo Estimators**](documents/large_deviations_and_weak_convergence_of_measures.pdf)  
+(M.Sc. thesis)  [:fontawesome-solid-file-pdf: slides](documents/large_deviations_weak_convergence_slides.pdf)
 
-[:fontawesome-solid-file-pdf: Regularity of semilinear elliptic partial differential equations with critical Sobolev exponents ](https://www.diva-portal.org/smash/get/diva2:1334760/FULLTEXT01.pdf)
-My bachelor's thesis on the topic of weak solutions of semilinear elliptic
+- Awarded **Mittag-Leffler Prize** for mathematical thesis work of outstanding scientific value.
+- Develops the theory of weak convergence of measures and introduces the $\tau$-topology on
+the space of finite signed measures. Proves that the strong law of large numbers for the
+empirical distributions of the importance sampling estimator.
+- Develops the central theory for large deviations of i.i.d. random variables in topological linear spaces. Proves Cramér's theorem in Polish spcaces and shows how Sanov's
+Theorem in the $\tau$-topology can be proved using projective systems, using results due to de Acosta.
+
+
+[:fontawesome-solid-file-pdf: Regularity of semilinear elliptic partial differential equations with critical Sobolev exponents ](https://www.diva-portal.org/smash/get/diva2:1334760/FULLTEXT01.pdf)  
+(B.Sc. thesis)
+
+- Weak solutions of semilinear elliptic
 equations and their regularity properties. Where the main theorem is the following
 
 Let $\Omega$ be of class $C^2$, $v:\Omega \to \mathbb{R}$, and $\mathbf{B}(x,v):\Omega\times\mathbb{R} \to \mathbb{R}$. If $|\mathbf{B}(x,v)| \leq |v(x)|^\gamma$, for some $\gamma < \frac{2}{n-2}$ and $g\in W^{2,2}(\Omega)$, then there exists a solution $u \in W^{1,2}(\Omega)$ to the equation

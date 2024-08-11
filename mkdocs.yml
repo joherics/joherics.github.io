@@ -13,7 +13,7 @@ theme:
     - navigation.tabs
     - navigation.tabs.sticky
     - navigation.sections
-    - navigation.expand
+    # - navigation.expand
     - navigation.path
   font:
     text: Roboto #Open Sans
@@ -21,13 +21,12 @@ theme:
 nav:
   - About Me:
     - index.md
-    - projects.md
   - Math:
     - math.md
   - RNG:
     - rng.md
-  - Scientific Computing:
-    - computing.md
+  # - Scientific Computing:
+  #   - computing.md
   - CS & Compilers:
     - algorithms.md
   - Languages and Tools:
