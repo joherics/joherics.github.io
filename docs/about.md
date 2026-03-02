@@ -3,9 +3,11 @@
 
 ## About me
 
-I'm a M.Sc. student at KTH, in Computer Science, specializing in High Performance Computing,
-as the final part of my Engineering Physics degree (Civilingenjör i Teknisk Fysik) and a M.Sc.
-student in Mathematics at Stockholm University. Currently writing my two theses.
+I'm a Computational Scientist working in the research department at ECMWF (European Centre for
+Medium-Range Weather Forecasts) on the GPU adaptation of the IFS as part of Destination Earth.
+I studied Engineering Physics (Civilingenjör i Teknisk Fysik) at KTH with a M.Sc.
+in Computer Science, specializing in High Performance Computing. I also studied mathematics
+with 
 
 Previously I worked for 2 years as a Research Engineer working on indoor positioning systems for mobile devices. Before that I spent most of my time studying mathematics though my formal undergraduate education
 is in Engineering Physics, and I've also taken courses in Business and Economics at
@@ -34,8 +36,5 @@ in that process is profiling. Do profile your code! There are great libraries ou
 * **Parallel Programming** - I have experience with CUDA, OpenMP and MPI and have programmed code which
 ran on multiple nodes in clusters. I also have some experience with more traditional
 threading and concurrency models in C++, Kotlin, and Java.
-
-
-
 
 

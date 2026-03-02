@@ -4,37 +4,21 @@ hide:
     - toc
 ---
 
-# Home
+# About me
 
-Welcome! here you may find something interesting related to math, scientific computing, C++, or  compilers.
+![alt](images/greenland.png){ width=400, align=right }
 
-I'm in the process of adding some more of my projects and links to articles and resources by others
-which I found useful and interesting.
-**It is very much a work in progress!**
-
+I am a computational Scientist in the research department at [**ECMWF**](https://www.ecmwf.int/en/about) (European Centre for Medium-Range Weather Forecasts) where I work on the GPU adaptation and optimization of our numerical weather prediction system, the IFS, as part of [Destination Earth](https://destine.ecmwf.int). Currently, I am working
+on an optimized GPU version ECMWF's radiation scheme. I have also contributed to the development of our GPU-aware data structures library, FIELD API, and our Fortran-GPU transpiler, Loki.
 
 
+Prior to joining ECMWF I studied Engineering Physics (Teknisk Fysik) with a M.Sc. degree in
+Computer Science, specializing in scientific computing and Monte Carlo methods on GPUs. I also studied pure mathematics at KTH and Stockholm University, specializing in analysis, probability theory, and PDEs. Before starting my master's studies I worked as a research engineer for 2 years at a startup developing indoor positioning systems for mobile devices. Working mainly on state estimation and bayesian filtering and signal processing using methods from machine learning.
 
-## About Me
-<!---
-I am a computational Scientist in the research department at ECMWF (European Centre for Medium-Range Weather Forecasts). I am part of Destination Earth project, working in the IFS performance and portability team.
--->
-
-
-
-I studied Engineering Physics (Teknisk Fysik a 5 year engineering programme) at KTH, Stockholm, but spent most of my time
-doing mathematics. After the bachelor's part of my engineering degree I worked as a research engineer for 2 years
-developing indoor positioning systems. I've also worked with optimization and testing of simulation
-software. In spring/summer 2024 I finished my master's studies in:
-Pure Mathematics, specializing in, Analysis, Probability Theory, and PDEs; and in
-Computer Science, specializing in High Performance Computing.
 
 When I'm not doing math or programming I enjoy being outdoors, especially in the mountains
-climbing and skiing. I love everything composed by Bach and Beethoven and have played the piano since I was five.
-Lately I've also dabbled in compiler theory and implementation.
-Have a look at some of my projects and texts below if you want if you want to get a sense of what I like.
-
-
+climbing and skiing. I have played the piano since I was five and I love everything
+composed by Bach and Beethoven. I've also dabbled in compiler theory and implementation. Have a look at some of my projects and texts below if you want to get a sense of what I like. Maybe you can find something interesting related to math, scientific computing, C++, or  compilers, but  **this site is very much a work in progress!**
 
 
 ### Math 
@@ -43,9 +27,10 @@ Have a look at some of my projects and texts below if you want if you want to ge
 
 - Studies weak convergence and the $\tau$-topology on the space of finite signed measures, and large deviations
 of sums of i.i.d. random variables. Proves Sanov's and Cramér's theorems in their most general forms.
-- Awarded **Mittag-Leffler Prize** for mathematical thesis work of outstanding scientific value.
+- Awarded **Mittag-Leffler Prize** for mathematical thesis work of significant scientific value.
+- Awarded [**SMC Prize**](https://www.math-stockholm.se/en/priser/stockholm-mathematics-centre-prizes-for-excellent-doctoral-dissertations-and-master-theses-2023-2024-1.1372339) for excellent master thesis.
 
-[:fontawesome-solid-file-pdf: **Regularity of semilinear elliptic partial differential equations with critical Sobolev exponents**](https://www.diva-portal.org/smash/get/diva2:1334760/FULLTEXT01.pdf) (B.Sc. thesis)  
+[:fontawesome-solid-file-pdf: **Regularity of semilinear elliptic partial differential equations with critical Sobolev exponents**](https://www.diva-portal.org/smash/get/diva2:1334760/FULLTEXT01.pdf) (B.Sc. thesis)
 
 
 <!---
