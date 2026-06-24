@@ -16,7 +16,7 @@
 
 - [:material-web: C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) C++ core guidelines maintained by Bjarne Stroustrup and Herb Sutter.
 
-- [:simple-github: cppexamples](https://github.com/wertysas/cppexamples) Examples of various c++ idioms, patterns, and STL functionality.
+- [:simple-github: cppexamples](https://github.com/joherics/cppexamples) Examples of various c++ idioms, patterns, and STL functionality.
 
 ### Books
 I've read a ton of books on C++, these are the books which I
@@ -124,4 +124,3 @@ Project layout
     docs/
         index.md  # The documentation homepage.
         ...       # Other markdown pages, images and other files.
-

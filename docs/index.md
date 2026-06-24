@@ -61,7 +61,7 @@ Tao on his [blog](https://terrytao.wordpress.com/category/teaching/254a-ergodic-
 [:fontawesome-solid-file-pdf: **Gamma Random Variable generation on GPUs using CUDA**](documents/gamma_rng_on_gpus.pdf) (M.Sc. thesis
 [:fontawesome-solid-file-pdf: slides](documents/gamma_rng_slides.pdf))
 
-* [:simple-github: **gammaRNG**](https://github.com/wertysas/gammaRNG)
+* [:simple-github: **gammaRNG**](https://github.com/joherics/gammaRNG)
 
 
 * Explains the theory of random number generation on GPUs and implements several algorithms
@@ -75,7 +75,7 @@ float type.
 -->
 
 
-[:simple-github: **cLoxpp**](https://github.com/wertysas/cloxpp)
+[:simple-github: **cLoxpp**](https://github.com/joherics/cloxpp)
 **A Compiler and Virtual Machine, for the lox programming language**  
 Based on the later chapters of the book [Crafting Interpreters](https://craftinginterpreters.com/) by Robert
 Nystrom. However written entirely in modern C++ instead of C.
@@ -107,4 +107,3 @@ both from reproducibility and performance perspective.
 **Scientific Computing & Parallell Programming**  
 Optimization of scientific software and parallell algorithms. Especially GPU programming
 and optimization.
-

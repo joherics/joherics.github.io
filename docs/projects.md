@@ -49,7 +49,7 @@ generators and how to split up generators between threads and even machines in a
 can be reproduced on a different system. Doing so may even lead to worse performance, but I think it's a very important from a reproducibility perspective, which sometimes tend to be forgotten today.
 
 
-### [:simple-github: cloxpp](https://github.com/wertysas/cloxpp)
+### [:simple-github: cloxpp](https://github.com/joherics/cloxpp)
 An implementation of a compiler, virtual machine, and bytecode interpreter for the lox programming
 language. Based on the later chapters of the book [Crafting Interpreters](https://craftinginterpreters.com/) by Robert
 Nystrom, however written entirely in modern C++ instead of C (with an object oriented design).
@@ -68,4 +68,3 @@ computations on modern CPUs. By comparing the curent state of the art
 sequential [:simple-github: Ripser](https://github.com/Ripser/ripser)
 code for computating Vietoris-Rips peristent homology barcodes with the lock free algorithm
 presented in the paper [Towards Lockfree Persistent Homology](https://dl.acm.org/doi/10.1145/3350755.3400244)
-
